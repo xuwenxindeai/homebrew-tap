@@ -2,16 +2,29 @@
 
 ## How do I install these formulae?
 
-`brew install xuwenxindeai/tap/<formula>`
+Install Lanhu Design Reader:
 
-Or `brew tap xuwenxindeai/tap` and then `brew install <formula>`.
+```bash
+brew install xuwenxindeai/tap/lanhu-design-reader
+```
+
+Or tap first:
+
+```bash
+brew tap xuwenxindeai/tap
+brew install lanhu-design-reader
+```
 
 Or, in a `brew bundle` `Brewfile`:
 
 ```ruby
 tap "xuwenxindeai/tap"
-brew "<formula>"
+brew "lanhu-design-reader"
 ```
+
+## Formulae
+
+- `lanhu-design-reader`: Standalone Lanhu design reader CLI. Installs `lh-design`.
 
 ## Documentation
 
